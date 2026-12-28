@@ -1,5 +1,6 @@
 import { Clip, Scene, keys, pointer } from "strobe";
 import { write } from "../logic/letters.ts";
+import { music } from "../logic/music.ts";
 
 export default class Title extends Scene<"title"> {
   words: Clip[] = [];
@@ -7,6 +8,7 @@ export default class Title extends Scene<"title"> {
   time = 0;
 
   start() {
+    music("sneak");
     for (let x = 0; x < 30; x++) this.add("Rock", { x: x * 16, y: 224, pivot: [0, 0] }).goto(2);
     for (let i = 0; i < 60; i++) this.add("Rock", { x: (i % 30) * 16, y: i < 30 ? 240 : 256, pivot: [0, 0] }).goto([1, 17, 18][(i * 7) % 3]);
     write(this, "The weakest monster is getting out", 240, 136, true);

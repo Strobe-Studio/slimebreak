@@ -35,7 +35,7 @@ The game picks the edges of rock, brick, planks and chains by itself, from what 
 
 The gate opens only when every spark is taken. So no spark may be out of reach after a way that goes only one way.
 
-`strobe test` checks that each file is whole, guesses in whole tiles what can be reached (`logic/reach.ts`), and plays every level to its end with real keys (`tests/level-*.play.json`). Those runs were found by a search that changes its keys at most ten times a second.
+`strobe test` checks that each file is whole, guesses in whole tiles what can be reached (`logic/reach.ts`), and plays every level to its end with real keys (`tests/level-*.play.yaml`). Those runs were found by a search that changes its keys at most ten times a second.
 
 It was also tried that levels 3, 4 and 5 cannot be finished without their spring, potion and crate. **How hard a level is, no script can tell.** Only people can.
 

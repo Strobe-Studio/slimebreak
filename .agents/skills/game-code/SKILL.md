@@ -83,7 +83,9 @@ A scene is a clip with `goto("level-2", { lives: 3 })` for another scene, `data`
 - `game.time` `game.steps` `game.scene` `game.pause()` `game.resume()` `game.paused` `game.say("text")`. Paused, only an open menu goes on.
 - `random()` from 0 up to 1, `random.whole(1, 6)`, `random.pick(list)`, `random.chance(0.3)`, `random.mix(list)` gives a new list. `Math.random` is the same one.
 - `table("guns")` reads `data/guns.csv`, whose first line has the names: `.get("rifle").price` by the first column (`undefined` when it is not there), `.find((r) => r.price < 10)`, `.filter`, `.rows`, `.length`, `for (const r of table("guns"))`. `table("levels/waves")` is one elsewhere. Cells are numbers, `true` or `false`, or text, empty ones `null`; one word in a column makes all of it text. Formulas are not worked out yet. `data("story")` gives what is in `data/story.json`. Neither can be changed: copy a row with `{ ...row }`.
-- **Not there yet:** sounds from code, gamepads, saving, maps, touching and walls. Compare places instead.
+- `this.sound("bounce", { volume: 0.8, pan: -0.3, speed: 1.2, loop: true })` plays `audio/bounce.wav`, or else the file in `music/`; one in a folder is `"steps/gravel-1"`. `pan: "place"` is where the clip is. It gives the sound back: `.stop(0.2)` fades it out, `.volume = 0.5`, `.to({ volume: 0 }, 1)`, `.playing`. A loop ends with its clip.
+- `sounds.music("theme", { fade: 1, loop: true })` plays one piece at a time and goes on in the next scene; the one before fades out. `sounds.music(null, { fade: 2 })` ends it. `sounds.volume`, `sounds.musicVolume`, `sounds.stop()`. Write the names of sounds as plain text, not put together, so that they are read before they are needed.
+- **Not there yet:** gamepads, saving, maps, touching and walls. Compare places instead.
 
 **Without code:** `press: {goto: level-1}` on an instance, `- {at: 13, call: land}` under `calls:` in a scene or clip file. `call` runs the method of that name. See Buttons and actions in `.agents/skills/clips/SKILL.md`.
 
@@ -96,43 +98,49 @@ A scene is a clip with `goto("level-2", { lives: 3 })` for another scene, `data`
 - Values that outlive a scene are plain variables in a file in `logic/`. Rules and sums go there too, without clips.
 - A field may not have the name of something every clip has. Set `this.x` in `start()`.
 - Prices, speeds and other numbers to balance go in a table in `data/`, not in the code.
-- Chance is another one in every game, but the same in every `strobe play`. `"seed": 7` beside `"scene"` in a script, or `--seed 7`, gives another one.
+- Chance is another one in every game, but the same in every `strobe play`. `seed: 7` beside `scene` in a script, or `--seed 7`, gives another one.
 
 ## Check it
 
-After changing code: `strobe check`, then `strobe play --all`. After making a level or a rule: write a play script for it, short, that would fail without it.
+After changing code: `strobe test`. It checks the project, runs the rule tests and plays every script in `tests/`. A new rule gets a rule test and a new level a play script, short, that would fail without it. What to test and how: `.agents/skills/game-testing/SKILL.md`.
 
-`tests/level-1.play.json`:
+`tests/level-1.play.yaml`:
 
-```json
-{ "scene": "level-1", "data": { "lives": 2 }, "steps": [
-  { "hold": ["right"], "for": 60 },
-  { "expect": "count(Coin) == 1" },
-  { "say": "hero.x" },
-  { "hold": ["right"], "for": 60 },
-  { "until": "scene == level-2", "most": 10 }
-] }
+```yaml
+scene: level-1
+data: {lives: 2}
+steps:
+  - hold: [right]
+    for: 60
+  - expect: count(Coin) == 1
+  - say: hero.x
+  - hold: [right]
+    for: 60
+  - until: scene == level-2
+    most: 10
 ```
+
+`for` and `most` stand below the first word of their step, not below its dash. A number as a text or a key needs quotes: `tap: "1"`.
 
 | Step | |
 |---|---|
-| `"wait": 30` | 30 steps with nothing held. 60 are a second. |
-| `"hold": ["right"], "for": 60` | Keys that are held for so many steps. |
-| `"tap": "space"`, `"type": "Ada"` | A key pressed and let go; letters, one in a step. |
-| `"press": "playButton"` | An instance, `dialog.okButton` for one inside, or a place: `[640, 360]`. It fails when something is in front of it or it is off. |
-| `"drag": [[100, 100], [400, 100]], "for": 20` | The pointer goes down, moves and lets go. |
-| `"until": "scene == level-2", "most": 600` | Plays on, with nothing held, until it is true. It fails after `most` steps. |
-| `"expect": "hero.x > 400"` | Has to be true now. |
-| `"say": "hero.x"` | Puts the value into the answer. |
-| `"picture": "/tmp/end.png"` | Draws what is seen now. Look at it. |
-| `"goto": "level-3"` | Opens a scene. |
+| `wait: 30` | 30 steps with nothing held. 60 are a second. |
+| `hold: [right]`, `for: 60` | Keys that are held for so many steps. |
+| `tap: space`, `type: Ada` | A key pressed and let go; letters, one in a step. |
+| `press: playButton` | An instance, `dialog.okButton` for one inside, or a place: `[640, 360]`. It fails when something is in front of it or it is off. |
+| `drag: [[100, 100], [400, 100]]`, `for: 20` | The pointer goes down, moves and lets go. |
+| `until: scene == level-2`, `most: 600` | Plays on, with nothing held, until it is true. It fails after `most` steps. |
+| `expect: hero.x > 400` | Has to be true now. |
+| `say: hero.x` | Puts the value into the answer. |
+| `picture: /tmp/end.png` | Draws what is seen now. Look at it. |
+| `goto: level-3` | Opens a scene. |
 
 A comparison is a value, one of `== != < <= > >=`, and a value: a number, `true`, `"words in quotes"`, `scene`, `time` (seconds), `step`, `count(Coin)`, or names from the scene on: `hero.x`, `hero.speed`, `dialog.title.label`. On the right a single word is just a word; for a value of the scene write `scene.lives` there.
 
 ```sh
-strobe play --script tests/level-1.play.json                      # or --script - to try one from the pipe
+strobe play --script tests/level-1.play.yaml                      # or --script - to try one from the pipe
 strobe play --all                                                 # every script in tests/
 strobe play --scene level-1 --steps 90 --hold right --picture /tmp/a.png   # without a script
 ```
 
-The answer names the line of the step that failed and what the value was, the errors in the code, and the console. The exit code is 0 when all went well. The same script gives the same result every time. It does not tell whether the game is fun: say that nobody has played it when nobody has.
+The answer names the line of the step that failed and what the value was, the errors in the code, and the console. The exit code is 0 when all went well. The same script gives the same result every time. With `--json`, `sounds` lists what would be heard, with the step in which each began. It does not tell whether the game is fun, or how it sounds: say that nobody has played it when nobody has.

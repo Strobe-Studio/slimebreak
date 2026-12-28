@@ -2,6 +2,7 @@ import { Clip, Scene, keys, table } from "strobe";
 import type { Body } from "../logic/body.ts";
 import { write } from "../logic/letters.ts";
 import { at, TILE } from "../logic/level.ts";
+import { music } from "../logic/music.ts";
 import { done } from "../logic/progress.ts";
 import { begin, pushes, tick, type News, type World } from "../logic/world.ts";
 
@@ -29,6 +30,7 @@ export default class Level extends Scene<"level"> {
     const levels = table("levels").rows, n = Math.max(0, levels.findIndex((r) => r.level === (data?.level ?? "1-the-cell")));
     this.level = String(levels[n].level);
     this.wall.goto(n + 1);
+    music(n < 3 ? "sneak" : "break");
     for (const place of String(levels[n].torches).split(" ")) {
       const [x, y] = place.split(":").map(Number);
       this.add("Torch", { x, y, pivot: [0, 0] });
@@ -136,27 +138,47 @@ export default class Level extends Scene<"level"> {
     else if (part === "climb" && !this.slime.playing) this.slime.play(name);
   }
 
-  /** Shows one thing that happened. */
+  /** Shows one thing that happened, and lets it be heard. */
   tell(n: News) {
+    if (n.what === "jump") this.sound("jump");
     if (n.what === "land" && n.fast > 120) this.landing = 0.14;
-    if (n.what === "land" && n.fast > 200) this.puff("Puff");
-    if (n.what === "splash") this.puff("Splash");
-    if (n.what === "spring") this.blocks.get(n.x + "," + n.y)?.play("thrown", { once: true, then: "rest" });
-    if (n.what === "crack") this.blocks.get(n.x + "," + n.y)?.play("shake");
+    if (n.what === "land" && n.fast > 200) {
+      this.puff("Puff");
+      this.sound("land");
+    }
+    if (n.what === "splash") {
+      this.puff("Splash");
+      this.sound("splash");
+    }
+    if (n.what === "spring") {
+      this.blocks.get(n.x + "," + n.y)?.play("thrown", { once: true, then: "rest" });
+      this.sound("spring");
+    }
+    if (n.what === "crack") {
+      this.blocks.get(n.x + "," + n.y)?.play("shake");
+      this.sound("crumble");
+    }
     if (n.what === "gone") {
       this.once(this.blocks.get(n.x + "," + n.y)!, "fall");
       if (this.liquid(this.world.rows, n.x, n.y) === "!") this.tile("Acid", n.x, n.y).play("top");
     }
+    if (n.what === "crate" && !n.falls) this.sound("push");
     if (n.what === "crate") this.crates[n.n].to({ x: n.x * TILE, y: n.y * TILE }, n.falls ? 0.07 : 0.15, { ease: "linear" });
     if (n.what === "grow" || n.what === "shrink") {
       this.puff("Puff");
+      this.sound(n.what === "grow" ? "grow" : "shrink");
       this.potions.forEach((p) => (p.clip.alpha = p.big === this.me.big ? 1 : 0.35));
     }
     if (n.what === "spark") {
       this.once(this.sparks[n.n], "pop");
+      // Each one is a half step higher.
+      this.sound("spark", { speed: 2 ** (this.found / 12) });
       this.pips[this.found++].goto("full");
     }
-    if (n.what === "open") this.door.play("open", { once: true });
+    if (n.what === "open") {
+      this.door.play("open", { once: true });
+      this.sound("grow", { speed: 0.5 });
+    }
     if (n.what === "out") this.leave();
     if (n.what === "lost") this.melt();
   }
@@ -177,6 +199,7 @@ export default class Level extends Scene<"level"> {
   async leave() {
     this.over = true;
     done.add(this.level);
+    this.sound("gate");
     this.show("run");
     await this.slime.to({ x: this.door.x + 4 }, 0.15, { ease: "linear" });
     await this.slime.to({ alpha: 0, y: this.slime.y - 6 }, 0.4);
@@ -189,6 +212,7 @@ export default class Level extends Scene<"level"> {
   async melt() {
     this.over = true;
     this.show("melt");
+    this.sound("melt");
     this.slime.play(this.slime.part!, { once: true });
     await this.slime.ended();
     this.slime.visible = false;

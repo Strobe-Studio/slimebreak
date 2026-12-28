@@ -1,5 +1,6 @@
 import { Clip, Scene, keys, pointer, table } from "strobe";
 import { write } from "../logic/letters.ts";
+import { music } from "../logic/music.ts";
 import { done } from "../logic/progress.ts";
 
 const TOP = 84, HIGH = 24, LEFT = 150;
@@ -8,9 +9,11 @@ const TOP = 84, HIGH = 24, LEFT = 150;
 export default class Levels extends Scene<"levels"> {
   names: string[] = [];
   chosen = 0;
+  time = 0;
   slime!: Clip;
 
   start() {
+    music("sneak");
     write(this, "Where to?", 240, 48, true);
     table("levels").rows.forEach((r, i) => {
       this.names.push(String(r.level));
@@ -24,11 +27,13 @@ export default class Levels extends Scene<"levels"> {
   }
 
   choose(n: number) {
+    if (this.time > 0) this.sound("choose");
     this.chosen = (n + this.names.length) % this.names.length;
     this.slime.y = TOP - 6 + this.chosen * HIGH;
   }
 
-  update() {
+  update(dt: number) {
+    this.time += dt;
     if (keys.hit("escape")) { this.goto("title"); return; }
     if (keys.hit("down") || keys.hit("s")) this.choose(this.chosen + 1);
     if (keys.hit("up") || keys.hit("w")) this.choose(this.chosen - 1);

@@ -1,7 +1,0 @@
-{ "scene": "level", "steps": [
-  { "hold": ["right"], "for": 130 },
-  { "expect": "over == true" },
-  { "wait": 90 },
-  { "expect": "over == false" },
-  { "expect": "slime.x == 32" }
-] }

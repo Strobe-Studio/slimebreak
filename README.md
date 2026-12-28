@@ -6,7 +6,7 @@ You are the weakest monster in the dungeon: the slime that every hero squashes f
 
 A small pixel platformer, made with [Strobe](https://github.com/Strobe-Studio/strobe) as an example of a whole game.
 
-Six levels, a title and an end. **There is no sound yet**, because Strobe cannot play one from a game yet: see [the plan](docs/plan.md).
+Six levels, a title and an end, with sounds and music made by a small script. Your progress lasts until you close the game, because Strobe cannot save it yet: see [the plan](docs/plan.md).
 
 ## Play it
 
@@ -36,6 +36,7 @@ It is a plain folder. A level is a text file of 17 rows of 30 signs in `levels/`
 | `levels/` | The levels |
 | `logic/` | How the slime moves, what each tile does |
 | `scenes/level.ts` | Builds a level from its text and shows it |
+| `audio/make.mjs` | Makes the sounds and both songs: change a number or a note and run it. [More](docs/sound.md) |
 | `tests/` | `strobe test` tries the jumps, checks the levels, and plays each one to the end |
 
 ## Thanks
