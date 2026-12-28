@@ -31,7 +31,7 @@ One PNG for each frame, in `library/`, numbered at the end. Strobe shows a whole
 | Slime: stand, run, up, down, land, melt | done, 15 |
 | Rock: 16 edges and 2 more insides | done |
 | Spark, gate, torch, the wall of the cell | done |
-| Slime: climb, push. Big slime | step 2 |
-| Brick, cracked stone, plank, spring, chain, crate, ladder, spikes, water, acid, potions | step 2 |
-| A wall behind for each other level | step 3 |
-| Letters and numbers, 8 by 8 | step 3 |
+| Slime: climb, push. Big slime | done, 19 |
+| Brick, cracked stone, plank, spring, chain, crate, ladder, spikes, water, acid, potions | done |
+| A wall behind for each level, the hall, the night outside | done |
+| Letters and numbers, 8 by 9. The knight. Dust and splashes | done |

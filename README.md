@@ -2,11 +2,11 @@
 
 You are the weakest monster in the dungeon: the slime that every hero squashes for one point of experience. Tonight you are getting out.
 
-![The first level, played: the slime hops up through its cell, picks up ten sparks and leaves by the gate](docs/media/level-1.webp)
+![The slime hops over crumbling stone, rides chains, sinks through a flooded crypt, pushes a crate and crosses a vault of acid](docs/media/slimebreak.webp)
 
 A small pixel platformer, made with [Strobe](https://github.com/Strobe-Studio/strobe) as an example of a whole game.
 
-**An early version.** The first level can be played. Five more are drafts, and there is no sound yet: see [the plan](docs/plan.md).
+Six levels, a title and an end. **There is no sound yet**, because Strobe cannot play one from a game yet: see [the plan](docs/plan.md).
 
 ## Play it
 
@@ -16,13 +16,15 @@ Strobe cannot make a file to give to others yet, so the game is played inside it
 bin/dev path/to/slimebreak     # in Strobe's folder
 ```
 
-Open `scenes/level.scene.yaml` and press Ctrl+Enter. Take every spark and the gate opens.
+Open `scenes/title.scene.yaml` and press Ctrl+Enter. Take every spark and the gate opens.
 
 | Key | Does |
 |---|---|
 | Left, right, or A, D | Run |
-| Up, W or space | Jump. A short press is a small jump |
+| Up, W or space | Jump. A short press is a small jump. Held on a spring, it throws higher |
+| Up and down, or W, S | Climb a ladder |
 | R | Begin the level again |
+| Escape | Back to the list of levels |
 
 ## Change it
 
@@ -32,9 +34,9 @@ It is a plain folder. A level is a text file of 17 rows of 30 signs in `levels/`
 |---|---|
 | `docs/` | What the game is, how everything moves in numbers, the art style, the plan |
 | `levels/` | The levels |
-| `logic/body.ts` | How the slime moves |
-| `scenes/level.ts` | Builds a level from its text and runs it |
-| `tests/` | `strobe test` tries the jumps, checks the levels, and plays the first one to the end |
+| `logic/` | How the slime moves, what each tile does |
+| `scenes/level.ts` | Builds a level from its text and shows it |
+| `tests/` | `strobe test` tries the jumps, checks the levels, and plays each one to the end |
 
 ## Thanks
 

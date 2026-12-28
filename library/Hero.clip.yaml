@@ -1,0 +1,15 @@
+strobe: 1
+name: Hero
+size: [16, 24]
+fps: 4
+length: 12
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 24, src: library/hero/hero-1.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 24, src: library/hero/hero-2.png, crisp: true}

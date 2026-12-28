@@ -1,0 +1,45 @@
+strobe: 1
+name: Crack
+size: [16, 16]
+fps: 12
+length: 17
+labels:
+  - {at: 1, name: whole}
+  - {at: 2, name: shake}
+  - {at: 7, name: fall}
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/crack/crack-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/crack/crack-2.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 1, y: 0, w: 16, h: 16, src: library/crack/crack-3.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/crack/crack-2.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 1, y: 0, w: 16, h: 16, src: library/crack/crack-3.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/crack/crack-2.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 2, w: 16, h: 16, src: library/crack/fall-1.png, crisp: true}
+      - at: 9
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 7, w: 16, h: 16, src: library/crack/fall-2.png, crisp: true}
+      - at: 11
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 14, w: 16, h: 16, src: library/crack/fall-3.png, crisp: true}
+      - at: 13
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 22, w: 16, h: 16, src: library/crack/fall-3.png, crisp: true}

@@ -1,0 +1,17 @@
+strobe: 1
+name: Ladder
+size: [16, 16]
+fps: 12
+length: 2
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/ladder/ladder-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/ladder/ladder-2.png, crisp: true}

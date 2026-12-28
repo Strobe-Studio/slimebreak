@@ -1,0 +1,24 @@
+strobe: 1
+name: Potion
+size: [16, 16]
+fps: 4
+length: 8
+labels:
+  - {at: 1, name: green}
+  - {at: 5, name: white}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/potion/green-1.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/potion/green-2.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/potion/white-1.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/potion/white-2.png, crisp: true}

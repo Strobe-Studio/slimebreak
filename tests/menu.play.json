@@ -1,0 +1,15 @@
+{ "scene": "title", "steps": [
+  { "wait": 90 },
+  { "tap": "space" },
+  { "until": "scene == levels", "most": 5 },
+  { "wait": 5 },
+  { "tap": "down" },
+  { "tap": "down" },
+  { "expect": "chosen == 2" },
+  { "tap": "space" },
+  { "until": "scene == level", "most": 5 },
+  { "wait": 2 },
+  { "expect": "level == 3-trap-works" },
+  { "tap": "escape" },
+  { "until": "scene == levels", "most": 5 }
+] }

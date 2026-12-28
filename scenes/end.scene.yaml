@@ -1,0 +1,13 @@
+strobe: 1
+name: End
+size: [480, 272]
+fps: 24
+length: 1
+background: "#141a3c"
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: outside, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/outside.png, crisp: true}

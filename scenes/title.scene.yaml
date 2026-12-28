@@ -1,0 +1,16 @@
+strobe: 1
+name: Title
+size: [480, 272]
+fps: 24
+length: 1
+background: "#17152b"
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: wall, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/hall.png, crisp: true}
+          - {id: torch-1, kind: clip, x: 56, y: 120, w: 16, h: 24, src: library/Torch.clip.yaml, first: 1}
+          - {id: torch-2, kind: clip, x: 408, y: 120, w: 16, h: 24, src: library/Torch.clip.yaml, first: 3}
+          - {id: logo, kind: pixels, x: 56, y: 56, w: 368, h: 64, src: library/title/logo.png, crisp: true}

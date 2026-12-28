@@ -1,0 +1,114 @@
+strobe: 1
+name: Chain
+size: [16, 16]
+fps: 14
+length: 32
+labels:
+  - {at: 1, name: right-middle}
+  - {at: 5, name: right-start}
+  - {at: 9, name: right-end}
+  - {at: 13, name: right-single}
+  - {at: 17, name: left-middle}
+  - {at: 21, name: left-start}
+  - {at: 25, name: left-end}
+  - {at: 29, name: left-single}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-2.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-3.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-4.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-1.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-2.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-3.png, crisp: true}
+      - at: 8
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-4.png, crisp: true}
+      - at: 9
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-1.png, crisp: true}
+      - at: 10
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-2.png, crisp: true}
+      - at: 11
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-3.png, crisp: true}
+      - at: 12
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-4.png, crisp: true}
+      - at: 13
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-1.png, crisp: true}
+      - at: 14
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-2.png, crisp: true}
+      - at: 15
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-3.png, crisp: true}
+      - at: 16
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-4.png, crisp: true}
+      - at: 17
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-4.png, crisp: true}
+      - at: 18
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-3.png, crisp: true}
+      - at: 19
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-2.png, crisp: true}
+      - at: 20
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-m-1.png, crisp: true}
+      - at: 21
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-4.png, crisp: true}
+      - at: 22
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-3.png, crisp: true}
+      - at: 23
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-2.png, crisp: true}
+      - at: 24
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-l-1.png, crisp: true}
+      - at: 25
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-4.png, crisp: true}
+      - at: 26
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-3.png, crisp: true}
+      - at: 27
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-2.png, crisp: true}
+      - at: 28
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-r-1.png, crisp: true}
+      - at: 29
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-4.png, crisp: true}
+      - at: 30
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-3.png, crisp: true}
+      - at: 31
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-2.png, crisp: true}
+      - at: 32
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/chain/chain-s-1.png, crisp: true}

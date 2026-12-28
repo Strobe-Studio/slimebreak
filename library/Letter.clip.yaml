@@ -1,0 +1,143 @@
+strobe: 1
+name: Letter
+size: [8, 9]
+fps: 12
+length: 44
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-01.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-02.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-03.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-04.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-05.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-06.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-07.png, crisp: true}
+      - at: 8
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-08.png, crisp: true}
+      - at: 9
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-09.png, crisp: true}
+      - at: 10
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-10.png, crisp: true}
+      - at: 11
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-11.png, crisp: true}
+      - at: 12
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-12.png, crisp: true}
+      - at: 13
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-13.png, crisp: true}
+      - at: 14
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-14.png, crisp: true}
+      - at: 15
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-15.png, crisp: true}
+      - at: 16
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-16.png, crisp: true}
+      - at: 17
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-17.png, crisp: true}
+      - at: 18
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-18.png, crisp: true}
+      - at: 19
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-19.png, crisp: true}
+      - at: 20
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-20.png, crisp: true}
+      - at: 21
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-21.png, crisp: true}
+      - at: 22
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-22.png, crisp: true}
+      - at: 23
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-23.png, crisp: true}
+      - at: 24
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-24.png, crisp: true}
+      - at: 25
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-25.png, crisp: true}
+      - at: 26
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-26.png, crisp: true}
+      - at: 27
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-27.png, crisp: true}
+      - at: 28
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-28.png, crisp: true}
+      - at: 29
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-29.png, crisp: true}
+      - at: 30
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-30.png, crisp: true}
+      - at: 31
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-31.png, crisp: true}
+      - at: 32
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-32.png, crisp: true}
+      - at: 33
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-33.png, crisp: true}
+      - at: 34
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-34.png, crisp: true}
+      - at: 35
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-35.png, crisp: true}
+      - at: 36
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-36.png, crisp: true}
+      - at: 37
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-37.png, crisp: true}
+      - at: 38
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-38.png, crisp: true}
+      - at: 39
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-39.png, crisp: true}
+      - at: 40
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-40.png, crisp: true}
+      - at: 41
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-41.png, crisp: true}
+      - at: 42
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-42.png, crisp: true}
+      - at: 43
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-43.png, crisp: true}
+      - at: 44
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 9, src: library/letters/letter-44.png, crisp: true}

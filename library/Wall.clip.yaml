@@ -1,0 +1,29 @@
+strobe: 1
+name: Wall
+size: [480, 272]
+fps: 12
+length: 6
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/cell.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/cracks.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/traps.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/crypt.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/store.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/vault.png, crisp: true}

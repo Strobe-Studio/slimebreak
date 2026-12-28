@@ -1,0 +1,26 @@
+strobe: 1
+name: Spring
+size: [16, 16]
+fps: 16
+length: 8
+labels:
+  - {at: 1, name: rest}
+  - {at: 2, name: thrown}
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: -8, w: 16, h: 24, src: library/spring/spring-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: -8, w: 16, h: 24, src: library/spring/spring-2.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: -8, w: 16, h: 24, src: library/spring/spring-3.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: -8, w: 16, h: 24, src: library/spring/spring-1.png, crisp: true}

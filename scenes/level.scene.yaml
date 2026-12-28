@@ -6,10 +6,8 @@ length: 1
 background: "#17152b"
 layers:
   - id: layer-1
-    name: Wall
+    name: Picture
     keys:
       - at: 1
         shapes:
-          - {id: wall, kind: pixels, x: 0, y: 0, w: 480, h: 272, src: library/back/cell.png, crisp: true}
-          - {id: torch-1, kind: clip, x: 184, y: 80, w: 16, h: 24, src: library/Torch.clip.yaml}
-          - {id: torch-2, kind: clip, x: 376, y: 72, w: 16, h: 24, src: library/Torch.clip.yaml, first: 3}
+          - {id: wall, kind: clip, name: wall, x: 0, y: 0, w: 480, h: 272, src: library/Wall.clip.yaml}

@@ -1,7 +1,7 @@
-level,name,teaches
-1-the-cell,The cell,walking and jumping
-2-cracks,Cracks,floors that crumble and planks to jump up through
-3-trap-works,The trap works,springs and moving chains
-4-flooded-crypt,The flooded crypt,being big
-5-store-room,The store room,pushing
-6-acid-vault,The acid vault,all of it
+level,name,torches
+1-the-cell,The cell,184:80 376:72
+2-cracks,Cracks,88:72 280:96 392:56
+3-trap-works,The trap works,64:136 424:104
+4-flooded-crypt,The flooded crypt,104:72 344:72 256:120
+5-store-room,The store room,152:56 280:56 400:40
+6-acid-vault,The acid vault,24:176 440:72 296:24

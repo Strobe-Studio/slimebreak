@@ -5,10 +5,10 @@ Each step ends with something to try. The numbers in brackets are Strobe's own p
 | Step | What | Done when |
 |---|---|---|
 | **0. Plan** | Design, numbers, six draft levels, a test for them | **Done** |
-| **1. Level 1** | `logic/body.ts`, a scene that builds a level from its text, the pictures it needs | **Built.** A script finishes it. A person still has to say whether running and jumping feel right |
-| **2. All tiles** | Cracked stone, planks, springs, chains, water, big and small, crates, ladders. Each with its picture and a rule test | All six levels are finished by a script |
-| **3. It looks right** | A wall behind for each level, letters, small effects | A picture of each level was looked at |
-| **4. A whole game** | Title, level list, spark count, starting again, the end. Levels changed after playing | Somebody who has not seen it plays it to the end |
+| **1. Level 1** | `logic/body.ts`, a scene that builds a level from its text, the pictures it needs | **Done** |
+| **2. All tiles** | Cracked stone, planks, springs, chains, water, big and small, crates, ladders. Each with its picture and a rule test | **Done.** All six levels are finished by a script |
+| **3. It looks right** | A wall behind for each level, letters, small effects | **Done.** A picture of each level was looked at |
+| **4. A whole game** | Title, level list, spark count, starting again, the end. Levels changed after playing | **Built.** Somebody who has not seen it still has to play it to the end |
 | **5. Sound** | The files of [[sound]], then the calls in the code | Heard in the Play tab. Needs 300 and 536 |
 | **6. For others** | A version to play in the browser | The browser version needs 400 to 460 |
 
@@ -24,8 +24,8 @@ A trial with Strobe as it is on 27 December 2026: a level read from text, 240 pi
 | Walls and touching (540) | Not needed: tiles are looked up in the level's rows |
 | Maps from the side (910 is isometric) | Our own text levels |
 | Play scripts as YAML (563) | `tests/*.play.json` for now. Change them to `.play.yaml` when it has landed |
-| Text (200) | Letters as pixel pictures |
-| Saving (547) | Progress lasts until the game is closed |
+| Text (200) | Letters as pixel pictures: `logic/letters.ts` |
+| Saving (547) | Progress lasts until the game is closed, so every level is open from the start |
 | Giving the game to others (400 to 490) | People open the folder in Strobe |
 
 ## Chosen, and easy to change now

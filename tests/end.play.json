@@ -1,0 +1,6 @@
+{ "scene": "end", "steps": [
+  { "wait": 480 },
+  { "expect": "slime.x == 370" },
+  { "tap": "space" },
+  { "until": "scene == title", "most": 5 }
+] }
