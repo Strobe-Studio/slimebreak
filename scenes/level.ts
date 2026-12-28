@@ -54,8 +54,9 @@ export default class Level extends Scene<"level"> {
     this.slime.y = Math.round(this.me.y);
     this.show(!this.me.ground ? (this.me.vy < 0 ? "up" : "fall") : Math.abs(this.me.vx) > 8 ? "run" : this.landing > 0 ? "land" : "idle");
     this.collect();
-    if (Math.abs(this.me.x - this.door.x) < 56 && Math.abs(this.me.y - this.door.y - TILE) < 24 && this.door.part === "shut") this.door.play("open", { once: true });
-    if (meets(this.rows, this.me.x, this.me.y, "D")) this.leave();
+    // The door opens with the last spark, and until then nobody gets out.
+    if (!this.sparks.length && this.door.part === "shut") this.door.play("open", { once: true });
+    if (!this.sparks.length && meets(this.rows, this.me.x, this.me.y, "D")) this.leave();
     else if (lost(this.me, this.rows)) this.melt();
   }
 

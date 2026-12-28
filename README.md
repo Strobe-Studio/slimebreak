@@ -16,7 +16,7 @@ Strobe cannot make a file to give to others yet, so the game is played inside it
 bin/dev path/to/slimebreak     # in Strobe's folder
 ```
 
-Open `scenes/level.scene.yaml` and press Ctrl+Enter.
+Open `scenes/level.scene.yaml` and press Ctrl+Enter. Take every spark and the gate opens.
 
 | Key | Does |
 |---|---|

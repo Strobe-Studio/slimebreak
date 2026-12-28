@@ -35,4 +35,6 @@ The game picks the edges of the rock by itself, from what is beside it.
 
 ## Is it possible?
 
+The gate opens only when every spark is taken. So no spark may be out of reach after a way that goes only one way.
+
 `strobe test` checks that each file is whole, and that the door and everything to collect can be reached by a careful guess in whole tiles (`logic/reach.ts`). **That is not proof.** It does not know that cracked stone is gone afterwards, that a chain pushes, or that a crate can get stuck. A level counts as done when a play script in `tests/` finishes it and a person has played it.

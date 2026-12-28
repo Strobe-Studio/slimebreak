@@ -12,7 +12,7 @@ It is told without words. In the last level the slime passes a hero who is still
 
 - **Keys:** left and right to run, up or space to jump, up and down on a ladder, R to begin the level again.
 - **One level is one screen.** No scrolling. All of it can be seen before the first step.
-- **Goal:** reach the gate. **Sparks** are the experience that heroes left lying about: the slime takes it back. They are extra, and the row at the top shows how many were found.
+- **Goal:** take every spark, then reach the gate. **Sparks** are the experience that heroes left lying about: the slime takes it back. The gate opens when the last one is found, and the row at the top shows how many there are.
 - **A try is short.** Spikes, acid and falling out begin the level again after a second. There are no lives.
 - **Small and big.** A green potion makes the slime big and heavy, a white one small again. Small floats, big sinks and walks along the bottom. Big gets less from a spring.
 
