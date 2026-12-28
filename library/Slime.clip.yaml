@@ -1,0 +1,124 @@
+strobe: 1
+name: Slime
+size: [16, 16]
+fps: 12
+length: 48
+labels:
+  - {at: 1, name: idle}
+  - {at: 13, name: run}
+  - {at: 17, name: up}
+  - {at: 18, name: fall}
+  - {at: 19, name: land}
+  - {at: 21, name: melt}
+  - {at: 25, name: idle-left}
+  - {at: 37, name: run-left}
+  - {at: 41, name: up-left}
+  - {at: 42, name: fall-left}
+  - {at: 43, name: land-left}
+  - {at: 45, name: melt-left}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-1.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-2.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-1.png, crisp: true}
+      - at: 10
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-2.png, crisp: true}
+      - at: 12
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-3.png, crisp: true}
+      - at: 13
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-1.png, crisp: true}
+      - at: 14
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-2.png, crisp: true}
+      - at: 15
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-3.png, crisp: true}
+      - at: 16
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-4.png, crisp: true}
+      - at: 17
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-up.png, crisp: true}
+      - at: 18
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-fall.png, crisp: true}
+      - at: 19
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-land-1.png, crisp: true}
+      - at: 20
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-land-2.png, crisp: true}
+      - at: 21
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-1.png, crisp: true}
+      - at: 22
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-2.png, crisp: true}
+      - at: 23
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-3.png, crisp: true}
+      - at: 24
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-4.png, crisp: true}
+      - at: 25
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-1.png, crisp: true, flip: true}
+      - at: 28
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-2.png, crisp: true, flip: true}
+      - at: 31
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-1.png, crisp: true, flip: true}
+      - at: 34
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-2.png, crisp: true, flip: true}
+      - at: 36
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-idle-3.png, crisp: true, flip: true}
+      - at: 37
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-1.png, crisp: true, flip: true}
+      - at: 38
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-2.png, crisp: true, flip: true}
+      - at: 39
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-3.png, crisp: true, flip: true}
+      - at: 40
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-run-4.png, crisp: true, flip: true}
+      - at: 41
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-up.png, crisp: true, flip: true}
+      - at: 42
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-fall.png, crisp: true, flip: true}
+      - at: 43
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-land-1.png, crisp: true, flip: true}
+      - at: 44
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-land-2.png, crisp: true, flip: true}
+      - at: 45
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-1.png, crisp: true, flip: true}
+      - at: 46
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-2.png, crisp: true, flip: true}
+      - at: 47
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-3.png, crisp: true, flip: true}
+      - at: 48
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/slime/slime-melt-4.png, crisp: true, flip: true}

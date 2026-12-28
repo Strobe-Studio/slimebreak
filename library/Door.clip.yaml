@@ -1,0 +1,26 @@
+strobe: 1
+name: Door
+size: [24, 32]
+fps: 12
+length: 4
+labels:
+  - {at: 1, name: shut}
+  - {at: 2, name: open}
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 24, h: 32, src: library/door/door-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 24, h: 32, src: library/door/door-2.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 24, h: 32, src: library/door/door-3.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 24, h: 32, src: library/door/door-4.png, crisp: true}

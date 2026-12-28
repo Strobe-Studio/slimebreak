@@ -1,0 +1,20 @@
+strobe: 1
+name: Pip
+size: [8, 8]
+fps: 12
+length: 2
+labels:
+  - {at: 1, name: empty}
+  - {at: 2, name: full}
+calls:
+  - {at: 1, stop: true}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 8, src: library/spark/pip-1.png, crisp: true}
+      - at: 2
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 8, h: 8, src: library/spark/pip-2.png, crisp: true}

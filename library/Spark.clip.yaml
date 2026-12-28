@@ -1,0 +1,33 @@
+strobe: 1
+name: Spark
+size: [16, 16]
+fps: 8
+length: 8
+labels:
+  - {at: 1, name: shine}
+  - {at: 6, name: pop}
+layers:
+  - id: layer-1
+    name: Picture
+    keys:
+      - at: 1
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/spark-1.png, crisp: true}
+      - at: 3
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/spark-2.png, crisp: true}
+      - at: 4
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/spark-3.png, crisp: true}
+      - at: 5
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/spark-4.png, crisp: true}
+      - at: 6
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/pop-1.png, crisp: true}
+      - at: 7
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/pop-2.png, crisp: true}
+      - at: 8
+        shapes:
+          - {id: picture, kind: pixels, x: 0, y: 0, w: 16, h: 16, src: library/spark/pop-3.png, crisp: true}
